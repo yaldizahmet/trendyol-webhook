@@ -46,7 +46,7 @@ def health():
     return "ok", 200
 
 
-@app.route("/trendyol-webhook", methods=["POST"])
+@app.route("/webhook", methods=["POST"])
 def trendyol_webhook():
     if WEBHOOK_API_KEY:
         incoming_key = request.headers.get("x-api-key") or request.headers.get("X-Api-Key")
